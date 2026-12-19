@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudioUmeda</title>
+  <meta name="description" content="StudioUmeda のゲームと YouTube チャンネルの紹介サイトです。">
+  <meta property="og:title" content="StudioUmeda">
+  <meta property="og:description" content="StudioUmeda のゲームと YouTube チャンネルの紹介サイトです。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://studioumeda.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">Studio<span>Umeda</span></a>
+      <nav class="nav" aria-label="メインメニュー">
+        <a href="#games">Games</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== トップ ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker">Indie Game Studio</p>
+        <h1 class="hero-title">Studio<span>Umeda</span></h1>
+        <p class="hero-lead">ゲームを作って、動画で届ける。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">ゲームを見る</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@StudioUmeda" target="_blank" rel="noopener">YouTubeチャンネル</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ゲーム一覧 =====
+         ゲームを追加するときは <article class="game-card"> ... </article> を1つコピーして書き換えます。 -->
+    <section id="games" class="section">
+      <div class="container">
+        <h2 class="section-title">Games</h2>
+        <div class="game-grid">
+
+          <article class="game-card">
+            <a href="games/shoekick/" aria-label="くつとばし を遊ぶ">
+              <img class="game-thumb" src="images/shoekick.png" alt="くつとばし のタイトル画面" style="object-position: 50% 13%;" loading="lazy">
+            </a>
+            <div class="game-body">
+              <h3 class="game-title">くつとばし</h3>
+              <p class="game-desc">ブランコをこいで揺れを大きくし、いいところで靴を飛ばす！<br>1回35秒、飛んだ距離を競うミニゲームです。</p>
+              <div class="game-links">
+                <a class="btn btn-primary" href="games/shoekick/">▶ 今すぐ遊ぶ</a>
+                <span class="tag">ブラウザ・スマホ対応</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <a href="games/cubecut/" aria-label="CUBE CUT を遊ぶ">
+              <img class="game-thumb" src="images/cubecut.png" alt="CUBE CUT のタイトル画面" loading="lazy">
+            </a>
+            <div class="game-body">
+              <h3 class="game-title">CUBE CUT</h3>
+              <p class="game-desc">キューブでできた野菜をどんどん切っていく、みじん切りチャレンジ！<br>小さな島を冒険しながら素材を集めます。</p>
+              <div class="game-links">
+                <a class="btn btn-primary" href="games/cubecut/">▶ 今すぐ遊ぶ</a>
+                <span class="tag">ブラウザで遊べる</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <a href="games/escape-collection/" aria-label="脱出コレクション を遊ぶ">
+              <img class="game-thumb" src="images/escape-collection.png" alt="脱出コレクション のタイトル画面" loading="lazy">
+            </a>
+            <div class="game-body">
+              <h3 class="game-title">脱出コレクション</h3>
+              <p class="game-desc">部屋に隠された暗号やヒントを見つけて、扉を開けよう！<br>雰囲気の違う3つの部屋から選んで遊べる脱出ゲーム集です。</p>
+              <div class="game-links">
+                <a class="btn btn-primary" href="games/escape-collection/">▶ 今すぐ遊ぶ</a>
+                <span class="tag">ブラウザで遊べる</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== YouTube ===== -->
+    <section id="youtube" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">YouTube</h2>
+        <a class="yt-card" href="https://www.youtube.com/@StudioUmeda" target="_blank" rel="noopener">
+          <span class="yt-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          </span>
+          <span class="yt-text">
+            <span class="yt-name">@StudioUmeda</span>
+            <span class="yt-sub">ゲーム開発の様子やプレイ動画を投稿しています</span>
+          </span>
+          <span class="yt-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 自己紹介 ===== -->
+    <section id="about" class="section">
+      <div class="container about">
+        <h2 class="section-title">About</h2>
+        <p>StudioUmeda は個人で活動しているゲーム制作スタジオです。<br>
+          作ったゲームや、YouTube で公開している動画をこのサイトでまとめて紹介していきます。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> StudioUmeda</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
